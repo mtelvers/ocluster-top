@@ -9,7 +9,7 @@ license: "MIT"
 depends: [
   "dune" {>= "3.19"}
   "ocaml" {>= "5.0"}
-  "notty"
+  "notty-community"
   "lwt"
   "capnp-rpc-lwt" {>= "1.2.3" & < "2.0"}
   "capnp-rpc-unix" {>= "1.2.3" & < "2.0"}
